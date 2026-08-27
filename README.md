@@ -50,7 +50,7 @@ If missing, install from [git-scm.com/download/win](https://git-scm.com/download
 ```powershell
 cd $HOME\Documents
 git clone https://github.com/me-this/eth_scan
-cd eth-arb-logger
+cd eth_scan
 ```
 
 ### 4. Create a virtual environment and install dependencies
