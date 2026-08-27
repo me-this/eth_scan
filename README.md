@@ -49,7 +49,7 @@ If missing, install from [git-scm.com/download/win](https://git-scm.com/download
 
 ```powershell
 cd $HOME\Documents
-git clone <YOUR_GITHUB_REPO_URL> eth-arb-logger
+git clone https://github.com/me-this/eth_scan
 cd eth-arb-logger
 ```
 
